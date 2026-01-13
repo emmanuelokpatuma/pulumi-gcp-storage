@@ -1,0 +1,3 @@
+config:
+  gcp:project: erudite-cycle-479210-n0
+  gcp:region: us-central1
